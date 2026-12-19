@@ -7,8 +7,8 @@ Inform you about the various useful information related to your wifi , and also 
 Now updated to python , and still offering the .sh file too.
 
 # What to add:
-~~1. Packet loss calculator after 10 seconds of pinging~~
-~~2. A graph which would show pinging~~
-3. A written verdict which would say that if it is good enough to play with this
-4. Choose which server to ping. (Give better options for well known games)
-5. Make it look more better. (kinda done ?)
+~~- Packet loss calculator after 10 seconds of pinging~~
+~~- A graph which would show pinging~~
+- A written verdict which would say that if it is good enough to play with this
+- Choose which server to ping. (Give better options for well known games)
+- Make it look more better. (kinda done ?)
