@@ -1,6 +1,8 @@
 # netCheck
 check network info to see if your current wifi is good enough to play an online game.
 
+https://github.com/user-attachments/assets/f122eab8-f251-4d76-9d43-353726d8af82
+
 # What does (Should) it do ?
 Inform you about the various useful information related to your wifi , and also calculate if the packet loss is acceptable enough to play an online game or just switch the network. Also should allow pinging to the game servers directly.
 
